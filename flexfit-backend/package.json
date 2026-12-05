@@ -22,7 +22,7 @@
     "express-validator": "^7.3.2",
     "jsonwebtoken": "^9.0.3",
     "md5": "^2.3.0",
-    "mongoose": "^9.10.0",
+    "mongoose": "^9.12.2",
     "multer": "^2.3.0",
     "multer-storage-cloudinary": "^4.0.0",
     "nodemailer": "^10.0.12",
